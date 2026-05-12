@@ -2,8 +2,8 @@
 
 client_id = "4e71f79e42aa7a1f0b2ba4e913b22b5d"
 name = "hesabe-payment-app"
-application_url = "https://merchantapisandbox.hesabe.com/api/v1/shopify"
-embedded = true
+application_url = "https://testmerchantapi.hesabe.com/api/v1/shopify"
+embedded = false
 
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
@@ -45,8 +45,7 @@ api_version = "2026-07"
   topics = [ "app/scopes_update" ]
 
 [auth]
-redirect_urls = [ "https://merchantapisandbox.hesabe.com/api/v1/shopify/services" ]
+redirect_urls = [ "https://testmerchantapi.hesabe.com/api/v1/shopify/services" ]
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true

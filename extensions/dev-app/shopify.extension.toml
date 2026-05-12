@@ -8,16 +8,26 @@ handle = "dev-app"
 type = "payments_extension"
 uid = "9c83d04f-da49-7b3b-d6bd-aee9f541cbf48f5af678"
  
-merchant_label = "Offsite Payments App Extension"
-payment_session_url = "https://example.com/payment"
-refund_session_url = "https://example.com/refund"
+merchant_label = "Hesabe"
+
+payment_session_url = "https://testapi.hesabe.com/api/checkout/indirect/shopifyapp"
+refund_session_url  = "https://testapi.hesabe.com/api/checkout/indirect/shopifyapp_refund"
+capture_session_url = "https://testapi.hesabe.com/api/checkout/indirect/shopifyapp_capture"
+void_session_url    = "https://testapi.hesabe.com/api/checkout/indirect/shopifyapp_void"
+
+# Production (swap when promoting):
+# payment_session_url = "https://api.hesabe.com/api/checkout/indirect/shopifyapp"
+# refund_session_url  = "https://api.hesabe.com/api/checkout/indirect/shopifyapp_refund"
+# capture_session_url = "https://api.hesabe.com/api/checkout/indirect/shopifyapp_capture"
+# void_session_url    = "https://api.hesabe.com/api/checkout/indirect/shopifyapp_void"
+
 # List of ISO 3166 (alpha-2) country codes your app is available for installation by merchants. Learn more:
 # https://www.iso.org/iso-3166-country-codes.html
-supported_countries = ["US"]
+supported_countries = ["KW"]
 # List payment method names that your payment extension will support. Learn more:
 # https://github.com/activemerchant/payment_icons/blob/master/db/payment_icons.yml
-supported_payment_methods = ["visa"]
-supports_3ds = false
+supported_payment_methods = ["knet", "visa", "master", "american_express", "deema", "taly"]
+supports_3ds = true
 supports_installments = false
 supports_deferred_payments = false
 test_mode_available = true
